@@ -8,7 +8,7 @@ Once everything is properly installed (see [**`README`**](https://github.com/web
 
 After a few seconds, the app should open in a separate window. The `v1.0` interface looks like this:
 
-<img width="667" height="516" alt="image" src="https://github.com/user-attachments/assets/1bd13ae0-a020-48f4-a0be-c65268c005a0" />
+<img width="665" height="516" alt="image" src="https://github.com/user-attachments/assets/665a4a64-9a6c-4a53-a2df-e0e617a3759f" />
 
 ### The Interface
 The `StokesSimulator` app has **four** interactive components.
