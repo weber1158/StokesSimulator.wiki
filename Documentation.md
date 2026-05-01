@@ -17,7 +17,7 @@ The `StokesSimulator` app has several interactive components.
 #### Components
 1. Upon startup, the **UIAxes component** will plot the particles' settling velocities using the default model input parameters. Just like a normal MATLAB figure, you can mouse over the chart and a set of interactive tools will appear above the plot in the top-right corner. You can use these tools to zoom, pan, copy, and brush the data. You can also mouse over the individual data points to see the corresponding x- and y-coordinates. 
 
-2. The **Particle Diameter slider** just below the figure allows you to adjust the x-limits of the chart. The minimum and maximum can set manually by clicking inside of the display boxes on either side of the slider.
+2. The **Particle Diameter slider** just below the figure allows you to adjust the x-limits of the chart. The minimum and maximum can be set manually by clicking inside of the display boxes on either side of the slider.
 
 3. You can rescale the x- and/or y-axis of the figure by toggling the relevant **Logscale checkbox**.
 
@@ -91,7 +91,7 @@ where `z = (x - a1)/a2` and `x = log10(2r)` (recall that `r` is the radius of th
 <img width="665" height="617" alt="image" src="https://github.com/user-attachments/assets/8031f81b-50a8-41ce-8f72-4608f3988add" />
 
 #### Temperature Correction
-In the **Water tab**, you can simulate the Stokes' Law settling velocities of particles in water. Adjusting the **Temperature Slider** will change the density and dynamic viscosity of the fluid (i.e., the `rho_f` and `mu_f` terms). This calculation is done by fitting polynomial models to data from [Engineers Edge](https://www.engineersedge.com/physics/water__density_viscosity_specific_weight_13146.htm). Water density varies as a function of temperature according to a third-order polynomial while the dynamic viscosity of water follows a fourth-order polynomial:
+In the **Water tab**, you can simulate the Stokes' Law settling velocities of particles in water. Adjusting the **Temperature slider** will change the density and dynamic viscosity of the fluid (i.e., the `rho_f` and `mu_f` terms). This calculation is done by fitting polynomial models to data from [Engineers Edge](https://www.engineersedge.com/physics/water__density_viscosity_specific_weight_13146.htm). Water density varies as a function of temperature according to a third-order polynomial while the dynamic viscosity of water follows a fourth-order polynomial:
 
 <img width="800" height="360" alt="water_density_viscosity" src="https://github.com/user-attachments/assets/8bf4fe5c-7e22-43d5-95c2-96d4189ed161" />
 
